@@ -1,0 +1,10 @@
+nome = input("")
+idade = int(input())
+sexo = input("")
+cpf = input("")
+nascimento = input("")
+setor = int(input())
+cargo = input("")
+salario = float(input())
+funcionario = {'nome': nome, 'idade': idade, 'sexo': sexo, 'cpf': cpf, 'nascimento': nascimento, 'setor': setor, 'cargo': cargo, 'salario': salario}
+print(funcionario)
